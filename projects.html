@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Skills — Simon Odhiambo</title>
+  <meta name="description" content="Explore Simon Odhiambo's projects and the skills and technologies used to build them." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+
+<body class="projects-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Simon Odhiambo home">
+        <span class="brand__mark" aria-hidden="true">SO</span>
+        <span class="brand__text">
+          <span class="brand__name">Simon Odhiambo</span>
+          <span class="brand__role">Web Developer</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html#projects" class="nav-link" aria-current="page">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="eyebrow">Selected work</p>
+          <h1>Projects, <span class="accent">tools</span>, and the skills behind them.</h1>
+          <p class="lead">
+            A closer look at the projects in my portfolio and the technologies and practical skills
+            used to build each one.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projects &amp; skills used</h2>
+          <p>Each project combines clear interfaces with focused, practical functionality.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-badge">Search &amp; discovery</div>
+            <h3>Recipe Finder</h3>
+            <p class="project-desc">
+              A recipe browsing experience that helps users search, filter, and discover recipes
+              through a clean, responsive interface.
+            </p>
+            <h4>Skills used</h4>
+            <div class="tag-row" aria-label="Recipe Finder skills">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">React</span>
+              <span class="tag">Search &amp; filtering</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-small" type="button" onclick="window.open('https://recipe-finder-8lwu.vercel.app/', '_blank', 'noopener,noreferrer')">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-badge">Task management</div>
+            <h3>To-Do List</h3>
+            <p class="project-desc">
+              A lightweight task manager for adding, completing, and removing tasks, designed to
+              stay easy to use on mobile and desktop.
+            </p>
+            <h4>Skills used</h4>
+            <div class="tag-row" aria-label="To-Do List skills">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">DOM interactions</span>
+              <span class="tag">Task state handling</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-small" type="button" data-modal-open="todoModal">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-badge">Python + HTML</div>
+            <h3>Coffee Signage</h3>
+            <p class="project-desc">
+              A signage concept that uses Python to prepare or update content and HTML to display
+              menu items and daily specials.
+            </p>
+            <h4>Skills used</h4>
+            <div class="tag-row" aria-label="Coffee Signage skills">
+              <span class="tag">Python</span>
+              <span class="tag">HTML</span>
+              <span class="tag">Content generation</span>
+              <span class="tag">Template rendering</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-small" type="button" data-modal-open="coffeeModal">View project</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Core skills</h2>
+          <p>Tools and techniques used across the projects.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Front-end development</h3>
+            <p>Building responsive, accessible interfaces and polished page layouts.</p>
+            <div class="tag-row" aria-label="Front-end skills">
+              <span class="tag">Semantic HTML</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">Responsive CSS</span>
+              <span class="tag">Pseudo-classes</span>
+              <span class="tag">Transforms</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>JavaScript interactions</h3>
+            <p>Adding practical behavior to interfaces and handling user actions.</p>
+            <div class="tag-row" aria-label="JavaScript skills">
+              <span class="tag">DOM events</span>
+              <span class="tag">Search &amp; filtering</span>
+              <span class="tag">UI state</span>
+              <span class="tag">Form interactions</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Python &amp; templates</h3>
+            <p>Preparing content with Python and structuring it for HTML presentation.</p>
+            <div class="tag-row" aria-label="Python skills">
+              <span class="tag">Python</span>
+              <span class="tag">Content logic</span>
+              <span class="tag">HTML templates</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>UI &amp; usability</h3>
+            <p>Keeping project experiences readable, straightforward, and usable across screen sizes.</p>
+            <div class="tag-row" aria-label="UI and usability skills">
+              <span class="tag">Responsive design</span>
+              <span class="tag">Accessibility</span>
+              <span class="tag">Clear interaction patterns</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-layer" data-modal-layer data-open="false" aria-hidden="true">
+    <div class="modal" data-modal role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">Project details</h3>
+        <button class="modal-close" type="button" data-modal-close aria-label="Close project details">&times;</button>
+      </div>
+      <div class="modal-body" data-modal-body></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Simon Odhiambo. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
